@@ -14,21 +14,6 @@
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/dushimimana-rukundo-bless/badges)
 [![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/bless!)
 
-## 🎓 Badges and learning
-
-| Badge | From |
-|---|---|
-| Network Technician Career Path | Cisco |
-| Networking Devices and Initial Configuration | Cisco |
-| Network Support and Security | Cisco |
-| Network Addressing and Basic Troubleshooting | Cisco |
-| Networking Basics | Cisco |
-| Data Analytics Essentials | Cisco |
-| ISC2 Candidate (program member, not a certification) | ISC2 |
-| AI Literacy | IBM SkillsBuild |
-
-You can verify all of them on [Credly](https://www.credly.com/users/dushimimana-rukundo-bless/badges).
-
 ## 🚀 Featured projects
 
 | Project | What it is |
