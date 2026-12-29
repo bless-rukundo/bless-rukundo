@@ -24,7 +24,7 @@
 | Network Addressing and Basic Troubleshooting | Cisco |
 | Networking Basics | Cisco |
 | Data Analytics Essentials | Cisco |
-| ISC2 Candidate | ISC2 |
+| ISC2 Candidate (program member, not a certification) | ISC2 |
 | AI Literacy | IBM SkillsBuild |
 
 You can verify all of them on [Credly](https://www.credly.com/users/dushimimana-rukundo-bless/badges).
@@ -69,7 +69,6 @@ You can verify all of them on [Credly](https://www.credly.com/users/dushimimana-
 **Using**
 
 ![Cisco Networking](https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![UptimeRobot](https://img.shields.io/badge/UptimeRobot-3BD671?style=for-the-badge)
 
 **Learning**
@@ -77,4 +76,5 @@ You can verify all of them on [Credly](https://www.credly.com/users/dushimimana-
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white)
 ![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
